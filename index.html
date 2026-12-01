@@ -1,102 +1,136 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Digital Growth Hub - Learn Today. Grow Tomorrow. Practical digital skills and community learning.">
-<meta name="theme-color" content="#07172e">
-<title>Digital Growth Hub | Learn Today. Grow Tomorrow.</title>
-<link rel="icon" type="image/png" href="IMG_logo.png">
-<style>
-:root{--navy:#07172e;--navy2:#102b4e;--gold:#d9ad55;--gold2:#f4d995;--white:#fff;--light:#f5f7fb;--text:#26364a;--muted:#68778a;--line:#e4e9f0;--shadow:0 10px 28px rgba(7,23,46,.08)}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:88px;overflow-x:hidden}body{overflow-x:hidden}body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.65;background:#fff}a{text-decoration:none;color:inherit}button{font:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.container{width:min(1140px,92%);margin:auto}.section{padding:76px 0}.section-title{text-align:center;margin:0 auto 38px;max-width:760px}.eyebrow{color:#9a742e;font-size:12px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase}.section-title h2{color:var(--navy);font-size:clamp(28px,4vw,38px);line-height:1.2;margin:10px 0}.section-title p{color:var(--muted)}
-.header{position:sticky;top:0;z-index:1000;background:var(--navy);box-shadow:0 3px 18px #0002}.navbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;color:var(--gold2);font-size:19px;font-weight:800}.brand img{width:55px;height:55px;object-fit:contain;border-radius:50%;background:transparent;display:block}.nav-links{display:flex;align-items:center;gap:18px;list-style:none}.nav-links a{color:#fff;font-size:13px;font-weight:700}.nav-links a:hover{color:var(--gold2)}.menu-btn{display:none;color:#fff;background:transparent;border:0;font-size:28px;cursor:pointer}
-.hero{background:linear-gradient(120deg,#07172e,#15385e);color:#fff;min-height:540px;display:flex;align-items:center;padding:68px 0}.hero-content{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:46px}.hero h1{font-size:clamp(38px,5vw,58px);line-height:1.12;margin:16px 0}.hero h1 span{color:var(--gold2)}.hero-text p{color:#e1e8f1;max-width:590px;font-size:17px}.hero-buttons{display:flex;flex-wrap:wrap;gap:13px;margin-top:26px}.btn{display:inline-flex;justify-content:center;align-items:center;padding:12px 21px;border-radius:8px;font-weight:800;text-align:center;border:1px solid transparent;cursor:pointer;transition:.2s}.btn-primary{background:var(--gold);color:var(--navy)}.btn-primary:hover{background:var(--gold2);transform:translateY(-2px)}.btn-outline{border-color:var(--gold);color:#fff}.btn-outline:hover{background:var(--gold);color:var(--navy)}.hero-note{margin-top:22px;color:#d5dfeb;font-size:13px}.hero-image img{display:block;width:100%;max-height:390px;object-fit:cover;border-radius:18px;border:3px solid #d9ad5570;box-shadow:0 15px 45px #0005}
-.identity{background:var(--light)}.identity-card{position:relative;overflow:hidden;background:var(--navy);color:#fff;padding:35px;border-radius:15px;text-align:center;border-bottom:5px solid var(--gold)}.identity-card:before{content:"";position:absolute;inset:0;background:url("IMG_logo.png") center/220px no-repeat;opacity:.07;pointer-events:none}.identity-card h2,.identity-card p{position:relative}.identity-card h2{color:var(--gold2);font-size:29px;margin-bottom:10px}.identity-card p{max-width:850px;margin:auto;color:#e3eaf3}
-.category{margin:42px 0 18px;color:var(--navy);font-size:23px}.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.course-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:23px;box-shadow:var(--shadow);display:flex;flex-direction:column}.course-card.featured{border:2px solid var(--gold);background:#fffdf8}.course-card h3{color:var(--navy);font-size:19px;line-height:1.3;margin:12px 0 8px}.course-card p{color:var(--muted);font-size:14px}.course-icon{font-size:27px}.price{color:var(--navy);font-size:27px;font-weight:800;margin:12px 0 0}.duration{color:#8a6a2e;font-size:12px;font-weight:700}.course-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:15px}.course-actions .btn{font-size:13px;padding:10px 14px}.coming-soon{display:inline-block;background:#edf0f5;color:#526176;padding:8px 13px;border-radius:7px;font-size:12px;font-weight:800}
-.combo{background:var(--navy);color:#fff}.combo .section-title h2{color:#fff}.combo .section-title p{color:#d5dfeb}.combo-card{max-width:820px;margin:auto;padding:34px;border:1px solid var(--gold);border-radius:16px;background:#102644;position:relative;overflow:hidden}.combo-card:after{content:"";position:absolute;width:240px;height:240px;right:-50px;bottom:-70px;background:url("IMG_logo.png") center/contain no-repeat;opacity:.045;pointer-events:none}.combo-card h3{color:var(--gold2);font-size:27px}.combo-card .price{color:var(--gold2);font-size:40px}.combo-card ul{padding-left:20px;margin:18px 0;color:#e5ebf3}.combo-card li{margin:6px 0}.combo-note{color:#d5dfeb;font-size:13px;margin:12px 0 20px}.combo-old-price{color:#cbd5e1;text-decoration:line-through;font-size:20px}.combo-saving{color:#f4d995;font-weight:800;margin:8px 0 15px}.combo-brand{display:flex;align-items:center;gap:13px;margin-bottom:15px}.combo-brand img{width:58px;height:58px;object-fit:contain;border-radius:50%;background:transparent;display:block}.contact-logo,footer .footer-brand img{border-radius:50%;object-fit:contain;background:transparent;display:block}
-.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:38px;align-items:center}.mentor-image img{width:100%;max-height:420px;object-fit:cover;border-radius:15px;box-shadow:var(--shadow)}.about-copy h2{color:var(--navy);font-size:32px;margin-bottom:14px}.about-copy p{margin-bottom:12px;color:#58677a}.social-link{display:inline-block;margin-top:8px;color:#9a742e;font-weight:800}
-.mission-vision{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}.mission-vision .step{text-align:left;background:#f5f7fb}.mission-vision .step h3{color:#07172e}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{padding:22px;border-radius:12px;background:var(--light);text-align:center}.step strong{color:#9a742e;font-size:23px;display:block;margin-bottom:6px}.step h3{color:var(--navy);font-size:17px;margin-bottom:5px}.step p{color:var(--muted);font-size:13px}
-.starter{background:linear-gradient(180deg,#f5f7fb,#fff)}.gallery-window{overflow:hidden;max-width:980px;margin:auto;border-radius:16px;border:1px solid var(--line);background:#fff;padding:14px;box-shadow:var(--shadow)}.starter-track{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.starter-track img{width:100%;height:310px;object-fit:contain;background:#f7f8fa;border-radius:12px;touch-action:pan-y}.combo-kit-preview{margin:22px 0 18px;padding:12px;border:1px solid #d9ad5580;border-radius:13px;background:#0b1d35;text-align:center}.combo-kit-preview a{display:block}.combo-kit-preview img{display:block;width:100%;max-height:330px;object-fit:contain;border-radius:9px}.combo-kit-preview p{color:#f4d995;font-size:13px;font-weight:700;margin-top:9px}.starter-track a{display:block;min-width:0;scroll-snap-align:center}.starter-track a img{cursor:pointer;transition:transform .2s}
-.stats{background:linear-gradient(120deg,#07172e,#15385e);color:#fff}.stats .section-title h2{color:#fff}.stats .section-title p{color:#d5dfeb}.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.stat-card{text-align:center;padding:28px 16px;border:1px solid #d9ad5580;border-radius:14px;background:#102644}.stat-number{font-size:clamp(34px,5vw,48px);font-weight:900;color:var(--gold2);line-height:1.2}.stat-card h3{font-size:17px;margin-top:9px;color:#fff}.stat-card p{font-size:13px;color:#d5dfeb;margin-top:5px}
-.register{background:var(--light)}.register-box{max-width:850px;margin:auto;background:#fff;padding:32px;border-radius:15px;box-shadow:var(--shadow);text-align:center}.register-box h3{color:var(--navy);font-size:25px;margin-bottom:8px}.register-box p{color:#64748b;margin-bottom:18px}.payment-qr{width:210px;max-width:80%;display:block;margin:22px auto;padding:10px;background:#fff;border:1px solid var(--line);border-radius:12px}
-.contact{text-align:center}.contact-logo{width:75px;height:75px;object-fit:contain;margin-bottom:12px}.contact-links{display:flex;justify-content:center;flex-wrap:wrap;gap:13px;margin-top:22px}.contact-links a{color:var(--navy);border:1px solid var(--gold);padding:11px 18px;border-radius:7px;font-weight:800}.contact-links a:hover{background:var(--navy);color:#fff}.certificate-box{max-width:800px;margin:auto;padding:30px;text-align:center;border:2px solid
-var(--gold);border-radius:14px;background:#fffdf8}.certificate-box h3{color:var(--navy);font-size:24px}.certificate-box .coming-soon{margin-top:15px;background:#f4e7c8;color:#72521d}
-footer{background:#041124;color:#d5dfeb;text-align:center;padding:25px 10px;font-size:13px}footer strong{color:var(--gold2)}footer .footer-brand{display:flex;align-items:center;justify-content:center;gap:11px;margin-bottom:8px;color:var(--gold2);font-weight:800;font-size:18px}footer .footer-brand img{width:48px;height:48px;object-fit:contain}
-.modal{display:none;position:fixed;inset:0;z-index:2000;background:#061326d9;padding:20px;overflow-y:auto;align-items:center;justify-content:center}.modal.open{display:flex}.modal-panel{width:min(650px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:16px;padding:28px;position:relative;box-shadow:0 20px 70px #0005}.modal-panel h2{color:var(--navy);padding-right:35px;margin-bottom:8px}.modal-panel p{color:var(--muted);margin:8px 0}.modal-panel ul{padding-left:22px;margin:15px 0;color:#43536a}.modal-panel li{margin:7px 0}.modal-close{position:absolute;right:15px;top:12px;border:0;background:#eef1f5;border-radius:50%;width:36px;height:36px;font-size:23px;cursor:pointer;color:var(--navy)}
-@media(max-width:900px){.course-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.hero-content{gap:28px}}
-@media(max-width:700px){.mission-vision{grid-template-columns:1fr}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;padding:18px 5%;background:var(--navy);flex-direction:column;align-items:flex-start;gap:15px}.nav-links.show{display:flex}.hero-content,.about-grid{grid-template-columns:1fr}.hero{padding:58px 0}.hero-image{max-width:540px}.course-grid,.stats-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.section{padding:56px 0}.identity-card,.combo-card,.register-box{padding:24px 19px}.brand{font-size:15px}.brand img{width:45px;height:45px}.starter-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.starter-track a{min-width:88%}.starter-track img{width:100%;height:270px;scroll-snap-align:center}.modal-panel{padding:24px 19px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Growth Hub - Learn Today. Grow Tomorrow. Practical digital skills and community learning.">
+  <meta name="theme-color" content="#07172e">
+  <title>Digital Growth Hub | Learn Today. Grow Tomorrow.</title>
+  <link rel="icon" type="image/png" href="IMG_logo.png">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="header"><nav class="navbar container" aria-label="Main navigation">
-<a href="#home" class="brand"><img src="IMG_logo.png" alt="Digital Growth Hub Logo"><span>Digital Growth Hub</span></a>
-<button class="menu-btn" id="menu" aria-label="Open navigation menu" aria-expanded="false">☰</button>
-<ul class="nav-links" id="links">
-<li><a href="#home">Home</a></li><li><a href="#courses">Courses</a></li><li><a href="#free-learning">Free Learning</a></li><li><a href="#combo">Complete Combo</a></li><li><a href="#community">Community</a></li><li><a href="#about">About Us</a></li><li><a href="#signup">Sign Up</a></li><li><a href="#login">Login</a></li><li><a href="#contact">Contact</a></li>
-</ul></nav></header>
-<section class="section identity" id="identity"><div class="container"><div class="identity-card"><h2>Welcome to Digital Growth Hub</h2><p>A skill-development platform focused on helping learners understand the digital world, develop practical abilities and build confidence through structured learning and community support.</p></div></div></section>
-<main>
-<section class="hero" id="home"><div class="container hero-content"><div class="hero-text"><div class="eyebrow" style="color:var(--gold2)">LEARN TODAY. GROW TOMORROW.</div><h1>Learn Digital Skills.<br><span>Build Your Future.</span></h1><p>Develop practical digital skills, improve your communication and prepare yourself to explore opportunities in the digital world.</p><div class="hero-buttons"><a href="#courses" class="btn btn-primary">Explore Courses</a><a href="#register" class="btn btn-outline">Register Now</a></div><div class="hero-note">Practical Learning | Skill Development | Community Support</div></div><div class="hero-image"><img src="hero.png" alt="Digital Growth Hub"></div></div></section>
-<section class="section" id="free-learning"><div class="container"><div class="section-title"><div class="eyebrow">LEARN WITH US</div><h2>Free Learning Session</h2><p>Start with an introductory learning experience and understand the basics of digital marketing.</p></div><div class="course-grid"><article class="course-card featured"><span class="eyebrow">START HERE</span><h3>Basic of Digital Marketing</h3><p>An introductory program to understand digital marketing, its importance and opportunities in today's digital world.</p><ul><li>Introduction to Digital Marketing</li><li>Understanding the digital world</li><li>Why digital skills matter today</li><li>4–5 introductory learning sessions</li></ul><div class="price">FREE</div><div class="duration">Introductory Learning • 4–5 Sessions</div><div class="course-actions"><a class="btn btn-primary" href="#register">Register Now</a></div></article><div class="course-card"><h3>What You Will Explore</h3><p>Digital platforms, online audience behaviour, content awareness and the role of practical skills in today's world.</p><p style="margin-top:12px">A beginner-friendly introduction before choosing a professional learning program.</p></div></div><p style="text-align:center;margin-top:20px;color:#68778a;font-size:13px">Free Introductory Learning Session • Basic of Digital Marketing</p></div></section>
-<section class="section" id="courses"><div class="container"><div class="section-title"><div class="eyebrow">OUR LEARNING PROGRAMS</div><h2>Explore Our Courses</h2><p>Explore the learning paths. Detailed syllabus previews are available through Read More.</p></div>
-<h3 class="category">Paid Professional Programs</h3><div class="course-grid" id="paidCourses"></div>
-</div></section>
-<section class="section" id="trading-forex"><div class="container"><div class="section-title"><div class="eyebrow">SEPARATE LEARNING CATEGORY</div><h2>Trading &amp; Forex</h2><p>This is a separate optional learning category and is not included in the Complete Combo Package.</p></div><div class="course-grid"><article class="course-card"><span class="course-icon">📊</span><h3>Trading &amp; Forex</h3><p>Educational introduction to financial-market concepts, risk awareness and trading psychology. Not investment advice.</p><div class="duration">Separate program • Details will be announced</div><div class="course-actions"><span class="coming-soon">COMING SOON</span></div></article></div></div></section>
-<section class="section combo" id="combo"><div class="container"><div class="section-title"><div class="eyebrow" style="color:var(--gold2)">BEST VALUE LEARNING PATH</div><h2>Complete Combo Package</h2><p>One structured 180-day learning journey across digital, creative and communication skills.</p></div><div class="combo-card"><div class="combo-brand"><img src="IMG_logo.png" alt="Digital Growth Hub Logo"><h3>Complete Combo Package</h3></div><div class="price">₹9,999</div><div class="combo-saving">Complete Combo • 180 Days</div><p><strong>Program Duration: 180 Days</strong></p><p class="combo-note">The complete package includes these 22 core learning programs. The planned module durations add up to 120 days, followed by 60 days of guided practice, revision, assignments and project work:</p><ul><li>Digital Marketing Masterclass — 8 days</li><li>Social Media Marketing — 8 days</li><li>Instagram Growth — 5 days</li><li>Facebook Marketing — 4 days</li><li>Meta Ads Masterclass — 7 days</li><li>Sales Funnel & Lead Generation — 5 days</li><li>Personal Branding — 5 days</li><li>Sales Mastery — 5 days</li><li>Video Editing & Reels Creation — 8 days</li><li>Graphic Designing — 5 days</li><li>Canva Masterclass — 4 days</li><li>Content Creation & Photography — 6 days</li><li>YouTube Content Creation — 5 days</li><li>ChatGPT & AI Tools — 5 days</li><li>Prompt Engineering — 4 days</li><li>AI Content Writing — 4 days</li><li>AI Automation — 6 days</li><li>Communication Skills — 5 days</li><li>Spoken English — 7 days</li><li>Presentation Skills — 4 days</li><li>Personality Development — 5 days</li><li>Time Management — 5 days</li></ul><ul><li><strong>FREE Exclusive Digital Growth Hub Starter Kit</strong> with the Complete Combo</li><li>Guided practice, revision and practical assignments are included throughout the learning journey</li></ul><div
-class="combo-kit-preview"><a href="#starter-kit" aria-label="View Digital Growth Hub Starter Kit gallery"><img src="Starter_Kits..2.png" alt="Digital Growth Hub Starter Kit included with Complete Combo"></a><p>FREE STARTER KIT INCLUDED • Tap to view all kit images</p></div><p class="combo-note">The Starter Kit is a complimentary welcome gift with the Complete Combo. Kit dispatch, availability and delivery details will be confirmed by the team at enrolment.</p><a href="#register" class="btn btn-primary">Register for Combo</a></div></div></section>
-<section class="section" id="about"><div class="container about-grid"><div class="mentor-image"><img src="mentor.png" alt="Digital Growth Hub Mentor"></div><div
-class="eyebrow">ABOUT DIGITAL GROWTH HUB</div><h2>Learn Skills. Build Confidence. Grow.</h2><p>Digital Growth Hub is a skill-development initiative focused on digital education, practical learning and personal growth.</p><p>Our aim is to help learners understand digital platforms, develop useful skills and become more confident in their professional journey.</p><p>We believe that learning and consistent practice can create new possibilities.</p><div class="mission-vision"><article class="step"><h3>Our Mission</h3><p>To make practical digital education, communication skills and personal development more accessible, helping learners build confidence and prepare for new opportunities.</p></article><article class="step"><h3>Our Vision</h3><p>To build a trusted, digitally empowered learning community where people can learn, practice, support one another and grow towards a more capable future.</p></article></div><p><strong>Learn Today. Grow Tomorrow.</strong></p></div></div></section>
-<section class="section identity"><div class="container"><div class="section-title"><div class="eyebrow">OUR LEARNING PROCESS</div><h2>How It Works</h2></div><div class="steps"><div class="step"><strong>01</strong><h3>Register</h3><p>Submit your registration details.</p></div><div class="step"><strong>02</strong><h3>Connect</h3><p>Get information about the program.</p></div><div class="step"><strong>03</strong><h3>Learn</h3><p>Attend learning sessions and practice.</p></div><div class="step"><strong>04</strong><h3>Grow</h3><p>Continue developing your skills.</p></div></div></div></section>
-<section class="section starter" id="starter-kit"><div class="container"><div class="section-title"><div class="eyebrow">EXCLUSIVE COMBO GIFT</div><h2>Digital Growth Hub Starter Kit</h2><p>A welcome kit included with the Complete Combo Package.</p></div><div class="gallery-window"><div class="starter-track"><a href="#combo" aria-label="Go to Complete Combo Package"><img src="Starter_Kits..2.png" alt="Digital Growth Hub Starter Kit Preview 1"></a><a href="#combo" aria-label="Go to Complete Combo Package"><img src="Starter_Kit….png" alt="Digital Growth Hub Starter Kit Preview 2"></a></div></div><p style="text-align:center;color:var(--muted);font-size:13px;margin-top:14px">Swipe to view the kit images on mobile.</p></div></section>
-<section class="section stats"
-id="community"><div class="container"><div class="section-title"><div class="eyebrow" style="color:var(--gold2)">OUR COMMUNITY</div><h2>Growing Together</h2><p>Learning, connection and shared progress.</p></div><div class="stats-grid"><div class="stat-card"><div class="stat-number">500+</div><h3>Community Members</h3><p>A growing learning community</p></div><div class="stat-card"><div class="stat-number">22+</div><h3>Core Learning Programs</h3><p>Digital, creative and personal skills</p></div><div class="stat-card"><div class="stat-number">1</div><h3>Shared Growth Mission</h3><p>Learn Today. Grow Tomorrow.</p></div></div></div></section>
-<section class="section" id="certificate"><div class="container"><div class="certificate-box"><div class="eyebrow">LEARNING RECOGNITION</div><h3>Certificate of Completion</h3><p>Certificate feature is being prepared. Details will be announced soon.</p><span class="coming-soon">COMING SOON</span></div></div></section>
-<section class="section register" id="signup"><div class="container"><div class="section-title"><div class="eyebrow">JOIN OUR LEARNING COMMUNITY</div><h2>Student Sign Up</h2><p>Start by submitting your basic details and selecting the course you are interested in.</p></div><div class="register-box"><h3>Create Your Student Registration</h3><p>Tap below to open the official sign-up form. After submitting it, use the WhatsApp Community button to receive updates.</p><a class="btn btn-primary" href="https://forms.gle/5rKdiSqB9xKqUAAx6" target="_blank" rel="noopener">Sign Up / Fill Basic Details</a><p style="margin-top:18px">After completing the form:</p><a class="btn btn-outline" style="background:#075e54;color:#fff;border-color:#075e54" href="https://whatsapp.com/channel/0029VaprLUDKLaHiLS0sYk2p" target="_blank" rel="noopener">Join WhatsApp Community</a><p style="font-size:12px;margin-top:14px">Note: The form opens separately. The WhatsApp button is available here; automatic redirection after Google Form submission must be configured in the Google Form confirmation message.</p></div></div></section>
-<section class="section register" id="login"><div class="container"><div class="section-title"><div class="eyebrow">STUDENT AREA</div><h2>Student Login</h2><p>Your learning dashboard is being prepared.</p></div><div class="register-box"><h3>Student Dashboard</h3><p>Login access, course progress and learning resources will be activated in a future update.</p><span class="coming-soon">STUDENT LOGIN • COMING SOON</span></div></div></section>
-<section class="section register" id="register"><div class="container"><div class="section-title"><div class="eyebrow">JOIN DIGITAL GROWTH HUB</div><h2>Student Registration</h2><p>Submit your details through the registration form. Follow the payment instructions shared by the team.</p></div><div class="register-box"><h3>Register Now</h3><p>Complete the registration form to express your interest in the program.</p><a class="btn btn-primary" href="https://forms.gle/5rKdiSqB9xKqUAAx6" target="_blank" rel="noopener">Open Registration Form</a><p style="margin-top:22px">Payment instructions will be shared after registration and course confirmation. Please verify the recipient details before making any payment.</p></div></div></
-section>
-<section class="section contact" id="contact"><div class="container"><img class="contact-logo" src="IMG_logo.png" alt="Digital Growth Hub Logo"><div class="eyebrow">GET IN TOUCH</div><h2>Connect With Digital Growth Hub</h2><p>For course details and registration assistance, connect through our official channels.</p><div class="contact-links"><a href="https://whatsapp.com/channel/0029VaprLUDKLaHiLS0sYk2p" target="_blank" rel="noopener">WhatsApp Channel</a><a href="https://t.me/+uJ5wNeKPmadjMWQ1" target="_blank" rel="noopener">Telegram Channel</a><a href="https://www.instagram.com/digitalgrowthhub.in01/" target="_blank" rel="noopener">Business Instagram</a><a href="https://youtube.com/@digitalgrowthhub.in01?si=aEoTkn8b0WOFJYlW" target="_blank" rel="noopener">YouTube</a><a href="https://forms.gle/5rKdiSqB9xKqUAAx6" target="_blank" rel="noopener">Registration Form</a></div></div></section>
-</main>
-<footer><div class="footer-brand"><img src="IMG_logo.png" alt="Digital Growth Hub Logo"><span>Digital Growth Hub</span></div><p>Learn Today. Grow Tomorrow.</p><p>© 2026 Digital Growth Hub. All Rights Reserved.</p></footer>
-<div class="modal" id="courseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-panel"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="eyebrow">COURSE OVERVIEW</div><h2 id="modalTitle"></h2><p id="modalDescription"></p><h3 style="color:#07172e;margin-top:16px">What You Will Learn</h3><ul id="modalTopics"></ul><span class="coming-soon">COURSE DETAILS & ENROLMENT: COMING SOON</span></div></div>
-<script>
-const menuButton=document.getElementById("menu"),navLinks=document.getElementById("links");
-menuButton.addEventListener("click",()=>{const opened=navLinks.classList.toggle("show");menuButton.setAttribute("aria-expanded",opened?"true":"false")});
-document.querySelectorAll("#links a").forEach(a=>a.addEventListener("click",()=>{navLinks.classList.remove("show");menuButton.setAttribute("aria-expanded","false")}));
-const courses=[
-["⏰","Time Management","₹2,999","Plan your time and priorities with practical routines.",["Goal setting and prioritization","Daily and weekly planning","Focus and distraction management","Progress tracking"],5],
-["🎤","Presentation Skills","₹3,999","Present ideas in a structured and confident way.",["Presentation planning and structure","Voice, pace and body language","Slides and audience engagement","Practice presentation"],4],
-["🖌️","Canva Masterclass","₹4,999","Use Canva to design everyday business and social media materials.",["Canva workspace and templates","Posts, stories, presentations and flyers","Brand kit and reusable layouts","Practical design assignments"],4],
-["🤖","ChatGPT & AI Tools","₹4,999","Use AI tools responsibly for learning, research and productivity.",["AI fundamentals and practical use cases","Research, brainstorming and drafting","Productivity workflows and verification","Responsible AI use and limitations"],5],
-["💡","Prompt Engineering","₹4,999","Write clear prompts to get more relevant and useful AI outputs.",["Prompt structure and context","Role, task, format and constraints","Examples, iteration and refinement","Build a reusable prompt library"],4],
-["✍️","AI Content Writing","₹4,999","Use AI as a support tool for clear and audience-focused writing.",["Content briefs and audience understanding","Blogs, captions, scripts and email drafts","Editing, fact-checking and originality","Create a content sample pack"],4],
-["🗣️","Communication Skills","₹4,999","Improve clarity, listening and confidence in everyday communication.",["Active listening and clear expression","Conversation structure and confidence","Professional communication and etiquette","Guided speaking practice"],5],
-["🌱","Personality Development","₹4,999","Strengthen self-awareness, confidence and professional habits.",["Self-awareness and goal setting","Confidence and positive habits","Professional presence and etiquette","Personal development action plan"],5],
-["🚀","Instagram Growth","₹6,999","Improve profile positioning and build an organic content system.",["Profile optimization, bio and highlights","Reels strategy, hooks and content formats","Reach, engagement and insights","30-day Instagram content plan"],5],
-["📘","Facebook Marketing","₹6,999","Use Facebook pages and groups for brand awareness and engagement.",["Page setup and optimization","Content formats and community management","Facebook insights and growth basics","Practical page strategy"],4],
-["🌟","Personal Branding","₹6,999","Build a clear, credible and consistent professional identity.",["Brand positioning and audience","Profile, bio and visual consistency","Storytelling and trust-building content","Personal brand action plan"],5],
-["🎨","Graphic Designing","₹6,999","Create clean and consistent graphics for digital platforms.",["Design principles, layout and hierarchy","Typography, colour and visual balance","Social media creatives and brand assets","Create a mini design portfolio"],5],
-["📷","Content Creation & Photography","₹6,999","Plan content and capture better photos using a smartphone.",["Content ideas, scripting and shot lists","Framing, composition and natural lighting","Mobile photography and visual storytelling","Shoot a small content set"],6],
-["▶️","YouTube Content Creation","₹6,999","Understand how to plan, create and publish YouTube content.",["Channel setup and positioning","Video ideas, scripting and storytelling","Titles, thumbnails and publishing","Analytics and improvement basics"],5],
-["🌐","Spoken English","₹6,999","Build English speaking confidence through practical guided exercises.",["Daily-use vocabulary and sentence patterns","Pronunciation and speaking practice","Common conversation situations","Fluency-building activities"],7],
-["🧲","Sales Funnel & Lead Generation","₹7,999","Understand how to attract, capture and follow up with potential customers.",["Funnel stages and customer journey","Lead magnets, forms and landing pages","Lead tracking and follow-up systems","Funnel mapping exercise"],5],
-["🤝","Sales Mastery","₹7,999","Develop ethical sales conversations and customer-handling skills.",["Understanding customer needs","Questioning, listening and product presentation","Objection handling and follow-up","Role-play and sales conversation practice"],5],
-["🎬","Video Editing & Reels Creation","₹8,999","Create polished short-form videos using mobile editing workflows.",["Video basics, cuts and sequencing","Captions, transitions, audio and effects","Reels pacing, hooks and export settings","Edit and publish a sample reel"],8],
-["🎯","Meta Ads Masterclass","₹9,999","Learn the foundations of planning and measuring Meta ad campaigns.",["Business portfolio and Ads Manager overview","Campaign objectives, audiences and placements","Creative testing, budgets and optimization","Reporting, policies and campaign practice"],7],
-["⚙️","AI Automation","₹9,999","Explore automation concepts and connect repeatable work steps.",["Automation basics and workflow mapping","Triggers, actions and data flow concepts","No-code workflow examples","Testing, privacy and responsible use"],6],
-["📱","Social Media Marketing","₹12,999","Plan and manage a consistent social media presence for a brand.",["Platform selection and audience research","Content pillars, calendar and publishing workflow","Community engagement and insights","Social media strategy project"],8],
-["📈","Digital Marketing Masterclass","₹19,999","Understand digital marketing channels and plan complete online campaigns.",["Digital marketing fundamentals and customer journey","SEO, content marketing, email and social media overview","Marketing strategy, campaign planning and analytics","Practical campaign project and performance review"],8]
-];
-const courseGrid=document.getElementById("paidCourses");
-courses.forEach((c,i)=>{const card=document.createElement("article");card.className="course-card";card.innerHTML=`<span class="course-icon">${c[0]}</span><h3>${c[1]}</h3><p>${c[3]}</p><div class="duration">Market Price</div><div class="price">${c[2]}</div><div class="duration">${c[5]} Days • Planned module duration</div><div class="course-actions"><button class="btn btn-primary read-more" data-index="${i}">Read More</button><span class="coming-soon">COMING SOON</span></div>`;courseGrid.appendChild(card)});
-const modal=document.getElementById("courseModal"),modalTitle=document.getElementById("modalTitle"),modalDescription=document.getElementById("modalDescription"),modalTopics=document.getElementById("modalTopics");
-function closeModal(){modal.classList.remove("open");document.body.style.overflow=""}
-courseGrid.addEventListener("click",e=>{const
-b=e.target.closest(".read-more");if(!b)return;const c=courses[Number(b.dataset.index)];modalTitle.textContent=c[1];modalDescription.textContent=c[3]+" Module duration: "+c[5]+" days.";modalTopics.innerHTML="";c[4].forEach(topic=>{const li=document.createElement("li");li.textContent=topic;modalTopics.appendChild(li)});modal.classList.add("open");document.body.style.overflow="hidden"});
-document.getElementById("modalClose").addEventListener("click",closeModal);
-modal.addEventListener("click",e=>{if(e.target===modal)closeModal()});
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
-</script>
-</body></html>
 
+<body>
+<header class="header">
+  <nav class="navbar container" aria-label="Main navigation">
+    <a href="index.html" class="brand">
+      <img src="IMG_logo.png" alt="Digital Growth Hub Logo">
+      <span>Digital Growth Hub</span>
+    </a>
+
+    <button class="menu-btn" id="menu" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+
+    <ul class="nav-links" id="links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="free-learning.html">Free Learning</a></li>
+      <li><a href="combo.html">Complete Combo</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="signup.html">Sign Up</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="section identity">
+    <div class="container">
+      <div class="identity-card">
+        <h2>Welcome to Digital Growth Hub</h2>
+        <p>
+          A skill-development platform focused on helping learners understand
+          the digital world, develop practical abilities and build confidence
+          through structured learning and community support.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div>
+        <div class="eyebrow">LEARN TODAY. GROW TOMORROW.</div>
+        <h1>Learn Digital Skills.<br><span>Build Your Future.</span></h1>
+        <p>
+          Develop practical digital skills, improve your communication and
+          prepare yourself to explore opportunities in the digital world.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="courses.html">Explore Courses</a>
+          <a class="btn btn-outline" href="signup.html">Register Now</a>
+        </div>
+
+        <p class="hero-note">
+          Practical Learning | Skill Development | Community Support
+        </p>
+      </div>
+
+      <div class="hero-image">
+        <img src="hero.png" alt="Digital Growth Hub">
+      </div>
+    </div>
+  </section>
+
+  <section class="section stats">
+    <div class="container">
+      <div class="section-title">
+        <div class="eyebrow" style="color:var(--gold2)">OUR COMMUNITY</div>
+        <h2>Growing Together</h2>
+        <p>Learning, connection and shared progress.</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number">500+</div>
+          <h3>Community Members</h3>
+          <p>A growing learning community</p>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number">22+</div>
+          <h3>Core Learning Programs</h3>
+          <p>Digital, creative and personal skills</p>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number">1</div>
+          <h3>Shared Growth Mission</h3>
+          <p>Learn Today. Grow Tomorrow.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container section-title">
+      <div class="eyebrow">START YOUR LEARNING JOURNEY</div>
+      <h2>Choose Your Learning Path</h2>
+      <p>
+        Explore professional programs, begin with a free introduction
+        or discover the Complete Combo.
+      </p>
+
+      <div class="hero-buttons" style="justify-content:center">
+        <a class="btn btn-primary" href="courses.html">View All Courses</a>
+        <a class="btn btn-primary" href="free-learning.html">Free Learning</a>
+        <a class="btn btn-primary" href="combo.html">Complete Combo</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-brand">
+    <img src="IMG_logo.png" alt="Digital Growth Hub Logo">
+    <span>Digital Growth Hub</span>
+  </div>
+  <p>Learn Today. Grow Tomorrow.</p>
+  <p>© 2026 Digital Growth Hub. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
