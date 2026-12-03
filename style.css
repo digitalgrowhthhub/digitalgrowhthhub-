@@ -697,3 +697,15 @@ footer a:hover{color:#fff}
 .brand-inline-logo{display:inline-block;width:34px;height:34px;object-fit:contain;vertical-align:middle;margin-right:9px;background:#071b35;border-radius:7px;padding:2px}
 .brand-heading{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
 @media(max-width:480px){.footer-brand-logo{width:36px;height:36px}.brand-inline-logo{width:28px;height:28px}}
+
+
+/* STUDENT LOGIN MODAL */
+.dgh-login-modal{display:none;position:fixed;inset:0;z-index:10000;align-items:center;justify-content:center;padding:20px}
+.dgh-login-modal.is-open{display:flex}
+.dgh-login-backdrop{position:absolute;inset:0;background:rgba(4,15,32,.72)}
+.dgh-login-dialog{position:relative;width:min(420px,100%);padding:32px 26px 26px;border-radius:20px;background:#fff;text-align:center;box-shadow:0 24px 70px rgba(0,0,0,.3)}
+.dgh-login-x{position:absolute;right:12px;top:7px;border:0;background:transparent;color:#536174;font-size:29px;cursor:pointer}
+.dgh-login-lock{font-size:34px;margin:2px 0 8px}
+.dgh-login-eyebrow{margin:0;color:#1769ff;font-size:11px;font-weight:800;letter-spacing:1.5px}
+.dgh-login-dialog h2{margin:8px 0 10px;color:#0b1f3a;font-size:23px}
+.dgh-login-ok{margin-top:10px;padding:11px 28px;border:0;border-radius:9px;background:#1769ff;color:#fff;font-weight:700;cursor:pointer}
