@@ -1,1 +1,527 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Digital Growth Hub courses in Digital Marketing, AI, Communication, Sales, Content Creation and more.">
+  <title>Courses | Digital Growth Hub</title>
+  <style>
+    :root {
+      --navy: #071b3a;
+      --blue: #123d73;
+      --gold: #e7b84b;
+      --light: #f4f7fc;
+      --ink: #17243a;
+      --muted: #68758a;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--light);
+      line-height: 1.6;
+    }
+    a { text-decoration: none; }
+    .topbar {
+      background: var(--navy);
+      color: white;
+      padding: 13px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      color: white;
+      font-weight: 800;
+      font-size: 20px;
+    }
+    .brand span { color: var(--gold); }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    nav a {
+      color: white;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    nav a:hover { color: var(--gold); }
+    .hero {
+      background: linear-gradient(125deg, var(--navy), var(--blue));
+      color: white;
+      text-align: center;
+      padding: 65px 18px;
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: clamp(30px, 5vw, 46px);
+    }
+    .hero p {
+      max-width: 720px;
+      margin: 0 auto 20px;
+      color: #e1e9f5;
+    }
+    .slogan {
+      color: var(--gold);
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .container {
+      width: min(1120px, 92%);
+      margin: auto;
+    }
+    .section { padding: 45px 0; }
+    .section-heading {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: 29px;
+      margin: 0 0 7px;
+    }
+    .section-heading p {
+      color: var(--muted);
+      margin: 0;
+    }
+    .course-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 20px;
+    }
+    .course-card {
+      background: white;
+      border: 1px solid #e3e9f2;
+      border-radius: 15px;
+      padding: 22px;
+      box-shadow: 0 5px 18px rgba(7,27,58,.06);
+      display: flex;
+      flex-direction: column;
+    }
+    .course-card h3 {
+      color: var(--navy);
+      margin: 12px 0 8px;
+      font-size: 19px;
+      line-height: 1.35;
+    }
+    .course-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0 0 12px;
+    }
+    .course-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      background: #edf3fb;
+      border-radius: 12px;
+      font-size: 25px;
+    }
+    .price {
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 21px;
+      margin: 8px 0;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+    details {
+      border-top: 1px solid #e7ebf2;
+      padding-top: 12px;
+      margin-top: 5px;
+      font-size: 14px;
+    }
+    summary {
+      color: var(--blue);
+      font-weight: 700;
+      cursor: pointer;
+    }
+    details ul {
+      padding-left: 19px;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      gap: 9px;
+      flex-wrap: wrap;
+      margin-top: auto;
+      padding-top: 18px;
+    }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      flex: 1;
+    }
+    .btn-primary {
+      background: var(--navy);
+      color: white;
+    }
+    .btn-primary:hover { background: var(--blue); }
+    .btn-outline {
+      color: var(--navy);
+      border: 1px solid var(--navy);
+      background: white;
+    }
+    .free-card {
+      border: 2px solid #2a9d69;
+    }
+    .free-label {
+      display: inline-block;
+      color: #16774a;
+      background: #e4f7ed;
+      border-radius: 30px;
+      padding: 4px 11px;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .combo {
+      background: linear-gradient(130deg, #071b3a, #16477f);
+      color: white;
+      border-radius: 18px;
+      padding: 35px 25px;
+      text-align: center;
+      margin: 15px 0 45px;
+    }
+    .combo h2 { margin-top: 0; font-size: 30px; }
+    .combo .combo-price {
+      color: var(--gold);
+      font-size: 34px;
+      font-weight: 800;
+      margin: 8px 0;
+    }
+    .combo p { color: #e0e9f6; }
+    .combo .btn {
+      flex: initial;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 12px 22px;
+    }
+    .combo .actions { justify-content: center; }
+    .note {
+      background: #fff8e8;
+      border-left: 4px solid var(--gold);
+      padding: 13px 16px;
+      border-radius: 7px;
+      color: #65512a;
+      font-size: 14px;
+      margin: 20px 0;
+    }
+    footer {
+      background: var(--navy);
+      color: white;
+      padding: 30px 5%;
+      text-align: center;
+    }
+    footer p { margin: 6px 0; color: #d8e2ef; }
+    footer a { color: var(--gold); }
+    @media(max-width:600px) {
+      .topbar { justify-content: center; }
+      nav { justify-content: center; gap: 11px; }
+      .hero { padding: 48px 16px; }
+      .section { padding: 35px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="index.html">Digital <span>Growth Hub</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="combo.html">Combo</a>
+      <a href="mentor.html">Mentors</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="register.html">Register</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p class="slogan">LEARN TODAY. GROW TOMORROW.</p>
+    <h1>Explore Our Courses</h1>
+    <p>Learn practical digital, professional and personal development skills with Digital Growth Hub.</p>
+  </section>
+
+  <main class="container">
+
+    <section class="section">
+      <div class="section-heading">
+        <h2>Free Learning</h2>
+        <p>Start learning with our introductory course.</p>
+      </div>
+
+      <div class="course-grid">
+        <article class="course-card free-card">
+          <div class="course-icon">🎓</div>
+          <span class="free-label">100% FREE</span>
+          <h3>Basic of Digital Marketing</h3>
+          <p>Understand the fundamentals of digital marketing before moving to advanced learning.</p>
+          <div class="price">₹0 / Free</div>
+          <div class="meta">Introductory learning: 4–5 sessions</div>
+          <details>
+            <summary>Read More – Course Topics</summary>
+            <ul>
+              <li>Introduction to Digital Marketing</li>
+              <li>Evolution and importance of digital marketing</li>
+              <li>Overview of online platforms</li>
+              <li>Basic audience and marketing concepts</li>
+              <li>Introduction to digital career opportunities</li>
+            </ul>
+          </details>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://forms.gle/5rKdiSqB9xKqUAAx6" target="_blank" rel="noopener">Register Free</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h2>Professional Courses</h2>
+        <p>Explore all 22 paid courses. Select a course to view its learning topics and register.</p>
+      </div>
+
+      <div class="note">
+        Course fees shown below are the listed market prices. Individual course duration and batch schedule will be shared during registration.
+      </div>
+
+      <div class="course-grid" id="courseGrid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h2>Optional Special Course</h2>
+        <p>Available separately, outside the 22-course combo curriculum.</p>
+      </div>
+      <div class="course-grid">
+        <article class="course-card">
+          <div class="course-icon">📈</div>
+          <h3>Trading & Forex</h3>
+          <p>Optional learning module for those interested in understanding trading and forex concepts.</p>
+          <div class="price">₹9,999</div>
+          <div class="meta">Optional course · Batch details to be announced</div>
+          <details>
+            <summary>Read More – Course Topics</summary>
+            <ul>
+              <li>Introduction to financial markets</li>
+              <li>Basic trading terminology</li>
+              <li>Understanding forex market concepts</li>
+              <li>Risk awareness and responsible learning</li>
+            </ul>
+          </details>
+          <div class="actions">
+            <a class="btn btn-outline" href="https://forms.gle/5rKdiSqB9xKqUAAx6" target="_blank" rel="noopener">Register Interest</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="combo">
+      <h2>Complete Combo Program</h2>
+      <p>Build practical skills through the complete 22-course learning program.</p>
+      <div class="combo-price">₹9,999</div>
+      <p><strong>Program Duration: 180 Days</strong></p>
+      <p>Starter Kit included with the Complete Combo.</p>
+      <div class="actions">
+        <a class="btn" href="combo.html">Explore Complete Combo</a>
+        <a class="btn" href="https://forms.gle/5rKdiSqB9xKqUAAx6" target="_blank" rel="noopener">Register Now</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <h3>Digital Growth Hub</h3>
+    <p>Learn Today. Grow Tomorrow.</p>
+    <p>Learn • Connect • Practice • Grow</p>
+    <p>
+      <a href="https://whatsapp.com/channel/0029VaprLUDKLaHiLS0sYk2p" target="_blank" rel="noopener">WhatsApp</a> |
+      <a href="https://t.me/+uJ5wNeKPmadjMWQ1" target="_blank" rel="noopener">Telegram</a> |
+      <a href="https://www.instagram.com/digitalgrowthhub.in01/" target="_blank" rel="noopener">Instagram</a>
+    </p>
+    <p>Contact: +91 90651 10355</p>
+    <p>© <span id="year"></span> Digital Growth Hub. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    const registrationLink = "https://forms.gle/5rKdiSqB9xKqUAAx6";
+
+    const courses = [
+      {
+        name: "Time Management",
+        price: "₹2,999",
+        icon: "⏰",
+        topics: ["Goal setting and prioritisation", "Planning daily tasks", "Productivity techniques", "Managing deadlines"]
+      },
+      {
+        name: "Presentation Skills",
+        price: "₹3,999",
+        icon: "🎤",
+        topics: ["Presentation planning", "Public speaking basics", "Slide organisation", "Audience engagement"]
+      },
+      {
+        name: "Canva Masterclass",
+        price: "₹4,999",
+        icon: "🎨",
+        topics: ["Canva interface and tools", "Social media designs", "Posters and presentations", "Branding and templates"]
+      },
+      {
+        name: "ChatGPT & AI Tools",
+        price: "₹4,999",
+        icon: "🤖",
+        topics: ["Introduction to AI tools", "Using ChatGPT effectively", "AI for everyday work", "Practical productivity workflows"]
+      },
+      {
+        name: "Prompt Engineering",
+        price: "₹4,999",
+        icon: "💡",
+        topics: ["Prompt fundamentals", "Writing clear instructions", "Role and context prompting", "Practical prompt workflows"]
+      },
+      {
+        name: "AI Content Writing",
+        price: "₹4,999",
+        icon: "✍️",
+        topics: ["Content planning", "AI-assisted writing", "Social media captions", "Editing and content quality"]
+      },
+      {
+        name: "Communication Skills",
+        price: "₹4,999",
+        icon: "🗣️",
+        topics: ["Verbal communication", "Listening skills", "Confidence building", "Professional conversations"]
+      },
+      {
+        name: "Personality Development",
+        price: "₹4,999",
+        icon: "🌟",
+        topics: ["Self-awareness", "Confidence and positive habits", "Professional behaviour", "Personal growth"]
+      },
+      {
+        name: "Instagram Growth",
+        price: "₹6,999",
+        icon: "📱",
+        topics: ["Instagram profile optimisation", "Content strategy", "Reels and engagement", "Organic growth methods"]
+      },
+      {
+        name: "Facebook Marketing",
+        price: "₹6,999",
+        icon: "📘",
+        topics: ["Facebook page setup", "Content planning", "Community engagement", "Marketing fundamentals"]
+      },
+      {
+        name: "Personal Branding",
+        price: "₹6,999",
+        icon: "👤",
+        topics: ["Building your personal identity", "Positioning and niche", "Online presence", "Trust and credibility"]
+      },
+      {
+        name: "Graphic Designing",
+        price: "₹6,999",
+        icon: "🖌️",
+        topics: ["Design principles", "Colour and typography", "Layout and composition", "Creative social media designs"]
+      },
+      {
+        name: "Content Creation & Photography",
+        price: "₹6,999",
+        icon: "📸",
+        topics: ["Content ideas and planning", "Photography basics", "Framing and composition", "Creating engaging content"]
+      },
+      {
+        name: "YouTube Content Creation",
+        price: "₹6,999",
+        icon: "▶️",
+        topics: ["Channel setup", "Video planning", "Titles and thumbnails", "Audience development"]
+      },
+      {
+        name: "Spoken English",
+        price: "₹6,999",
+        icon: "🌐",
+        topics: ["Everyday English conversation", "Vocabulary development", "Sentence formation", "Speaking practice"]
+      },
+      {
+        name: "Sales Funnel & Lead Generation",
+        price: "₹7,999",
+        icon: "🎯",
+        topics: ["Understanding sales funnels", "Lead generation methods", "Lead qualification", "Follow-up strategies"]
+      },
+      {
+        name: "Sales Mastery",
+        price: "₹7,999",
+        icon: "🤝",
+        topics: ["Sales fundamentals", "Customer understanding", "Communication and objections", "Closing and follow-up"]
+      },
+      {
+        name: "Video Editing & Reels Creation",
+        price: "₹8,999",
+        icon: "🎬",
+        topics: ["Editing fundamentals", "Mobile editing workflow", "Reels and short videos", "Transitions, captions and export"]
+      },
+      {
+        name: "AI Automation",
+        price: "₹9,999",
+        icon: "⚙️",
+        topics: ["Automation fundamentals", "AI-powered workflows", "Productivity use cases", "Introduction to no-code automation"]
+      },
+      {
+        name: "Meta Ads Masterclass",
+        price: "₹9,999",
+        icon: "📢",
+        topics: ["Meta Ads overview", "Campaign objectives", "Audience and budget basics", "Campaign monitoring"]
+      },
+      {
+        name: "Social Media Marketing",
+        price: "₹12,999",
+        icon: "📲",
+        topics: ["Social media strategy", "Platform selection", "Content calendars", "Engagement and analytics"]
+      },
+      {
+        name: "Digital Marketing Masterclass",
+        price: "₹19,999",
+        icon: "💻",
+        topics: ["Digital marketing strategy", "SEO and online presence", "Social media marketing", "Paid advertising fundamentals", "Analytics and campaign planning"]
+      }
+    ];
+
+    const grid = document.getElementById("courseGrid");
+
+    grid.innerHTML = courses.map((course, index) => `
+      <article class="course-card">
+        <div class="course-icon">${course.icon}</div>
+        <h3>${course.name}</h3>
+        <p>Develop practical knowledge and skills in ${course.name}.</p>
+        <div class="price">${course.price}</div>
+        <div class="meta">Market Price · Batch duration to be announced</div>
+        <details>
+          <summary>Read More – Course Topics</summary>
+          <ul>
+            ${course.topics.map(topic => `<li>${topic}</li>`).join("")}
+          </ul>
+        </details>
+        <div class="actions">
+          <a class="btn btn-outline" href="${registrationLink}" target="_blank" rel="noopener">Register Now</a>
+        </div>
+      </article>
+    `).join("");
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
