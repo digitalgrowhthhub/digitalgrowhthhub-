@@ -690,3 +690,10 @@ footer a:hover{color:#fff}
   .brand-name{font-size:12px!important;padding:6px 8px!important}
   .brand-name small{font-size:7px!important;letter-spacing:.55px}
 }
+
+/* Original logo beside prominent brand mentions site-wide */
+.footer-brand{display:flex;align-items:center;gap:10px}
+.footer-brand-logo{width:42px;height:42px;object-fit:contain;background:#071b35;border-radius:8px;padding:3px}
+.brand-inline-logo{display:inline-block;width:34px;height:34px;object-fit:contain;vertical-align:middle;margin-right:9px;background:#071b35;border-radius:7px;padding:2px}
+.brand-heading{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+@media(max-width:480px){.footer-brand-logo{width:36px;height:36px}.brand-inline-logo{width:28px;height:28px}}
