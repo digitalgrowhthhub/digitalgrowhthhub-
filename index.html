@@ -8,7 +8,9 @@
   <title>Home | Digital Growth Hub</title>
   <link rel="icon" href="IMG_logo.png">
   <link rel="stylesheet" href="style.css">
-</head>
+<style>
+.home-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}.home-hero-photo{padding:12px;border:1px solid #d9eaff;border-radius:24px;background:#fff;box-shadow:var(--shadow)}.home-hero-photo img{display:block;width:100%;max-height:430px;object-fit:cover;border-radius:16px}.founder-section{background:#f5f9ff}.founder-grid{display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:42px}.founder-photo{padding:12px;background:#fff;border:1px solid var(--border);border-radius:22px;box-shadow:var(--shadow)}.founder-photo img{display:block;width:100%;max-height:420px;object-fit:cover;border-radius:14px}.founder-copy h2{margin:8px 0}.founder-copy h3{margin:12px 0 2px;color:var(--blue)}.founder-copy p{color:var(--muted);line-height:1.8}.founder-role{font-weight:700;color:var(--navy)!important}@media(max-width:700px){.home-hero-grid,.founder-grid{grid-template-columns:1fr}.home-hero-photo{max-width:520px;margin:0 auto}.founder-photo{max-width:420px;margin:0 auto}}
+</style></head>
 <body>
 
 <header>
@@ -41,17 +43,22 @@
 <main>
 
   <section class="hero">
-    <div class="container">
-      <div class="kicker">Skill Development • Practical Learning • Community</div>
-      <h1>Learn Skills.<br><span>Build Your Future.</span></h1>
-      <p>
-        Build practical digital, creative, AI and professional skills
-        through a progressive learning journey — from foundation to
-        advanced level.
-      </p>
-      <div class="actions">
-        <a class="btn gold" href="courses.html">Explore Courses</a>
-        <a class="btn outline" href="register.html">Register Now</a>
+    <div class="container home-hero-grid">
+      <div>
+        <div class="kicker">Skill Development • Practical Learning • Community</div>
+        <h1>Learn Skills.<br><span>Build Your Future.</span></h1>
+        <p>
+          Build practical digital, creative, AI and professional skills
+          through a progressive learning journey — from foundation to
+          advanced level.
+        </p>
+        <div class="actions">
+          <a class="btn gold" href="courses.html">Explore Courses</a>
+          <a class="btn outline" href="register.html">Register Now</a>
+        </div>
+      </div>
+      <div class="home-hero-photo">
+        <img src="hero.png" alt="Digital Growth Hub founder visual">
       </div>
     </div>
   </section>
@@ -83,6 +90,22 @@
           <h3>Learning Community</h3>
           <p>Learn with guidance and a supportive skill-development community.</p>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section founder-section">
+    <div class="container founder-grid">
+      <div class="founder-photo">
+        <img src="mentor.png" alt="Ravi Ranjan, Founder of Digital Growth Hub">
+      </div>
+      <div class="founder-copy">
+        <div class="kicker">The Person Behind the Mission</div>
+        <h2>Meet Our Founder</h2>
+        <h3>Ravi Ranjan</h3>
+        <p class="founder-role">Founder &amp; Super Admin</p>
+        <p>Building Digital Growth Hub as a learning community focused on practical digital, creative, AI and professional skills.</p>
+        <a class="insta" href="https://www.instagram.com/ravi_ranjan.26/" target="_blank" rel="noopener">Founder on Instagram: @ravi_ranjan.26</a>
       </div>
     </div>
   </section>
