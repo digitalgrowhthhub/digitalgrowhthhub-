@@ -282,6 +282,45 @@
   }
 }
 
+/* Keep certificate and footer logos compact and consistent */
+.brand-heading,
+.footer-brand{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:9px!important;
+}
+.brand-inline-logo,
+.footer-brand-logo{
+  display:inline-block!important;
+  width:24px!important;
+  height:24px!important;
+  min-width:24px!important;
+  min-height:24px!important;
+  max-width:24px!important;
+  max-height:24px!important;
+  flex:0 0 24px!important;
+  object-fit:contain!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  padding:0!important;
+  margin:0!important;
+  box-shadow:none!important;
+}
+@media(max-width:480px){
+  .brand-inline-logo,
+  .footer-brand-logo{
+    width:20px!important;
+    height:20px!important;
+    min-width:20px!important;
+    min-height:20px!important;
+    max-width:20px!important;
+    max-height:20px!important;
+    flex-basis:20px!important;
+  }
+}
+
 /* Student Portal: subtle Digital Growth Hub logo watermark */
 .dgh-login-dialog{
   overflow:hidden!important;
