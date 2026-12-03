@@ -229,11 +229,15 @@
     }
     footer p { margin: 6px 0; color: #d8e2ef; }
     footer a { color: var(--gold); }
-    @media(max-width:600px) {
-      .topbar { justify-content: center; }
-      nav { justify-content: center; gap: 11px; }
-      .hero { padding: 48px 16px; }
-      .section { padding: 35px 0; }
+    .topbar .menu { display:none; border:0; border-radius:8px; padding:9px 13px; background:#fff; color:var(--navy); font-weight:700; cursor:pointer; }
+    @media(max-width:700px) {
+      .topbar { justify-content:space-between; position:relative; }
+      .topbar .menu { display:block; }
+      .topbar nav.navlinks { display:none; position:absolute; top:100%; left:0; right:0; z-index:20; padding:14px 5%; background:var(--navy); flex-direction:column; gap:0; }
+      .topbar nav.navlinks.show { display:flex; }
+      .topbar nav.navlinks a { padding:11px 4px; border-bottom:1px solid rgba(255,255,255,.16); }
+      .hero { padding:48px 16px; }
+      .section { padding:35px 0; }
     }
   </style>
 </head>
@@ -241,12 +245,13 @@
 
   <header class="topbar">
     <a class="brand" href="index.html">Digital <span>Growth Hub</span></a>
-    <nav aria-label="Main navigation">
+    <button class="menu" type="button" aria-expanded="false" aria-label="Toggle navigation">☰ Menu</button>
+    <nav class="navlinks" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="courses.html">Courses</a>
       <a href="combo.html">Combo</a>
-      <a href="mentor.html">Mentors</a>
+      <a href="mentor.html">Trainers</a>
       <a href="gallery.html">Gallery</a>
       <a href="register.html">Register</a>
       <a href="contact.html">Contact</a>
@@ -536,6 +541,7 @@
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 
+  <script src="script.js"></script>
 </body>
 </html>
 
