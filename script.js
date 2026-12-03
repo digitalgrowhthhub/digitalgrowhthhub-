@@ -13,6 +13,22 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
   }
+
+  const loginModal = document.getElementById("dghLoginModal");
+  const openLogin = () => {
+    if (!loginModal) return;
+    loginModal.classList.add("is-open");
+    loginModal.setAttribute("aria-hidden", "false");
+  };
+  const closeLogin = () => {
+    if (!loginModal) return;
+    loginModal.classList.remove("is-open");
+    loginModal.setAttribute("aria-hidden", "true");
+  };
+  document.querySelectorAll("[data-dgh-login-open]").forEach((button) => button.addEventListener("click", openLogin));
+  document.querySelectorAll("[data-dgh-login-close]").forEach((button) => button.addEventListener("click", closeLogin));
+  if (window.location.hash === "#student-login") openLogin();
+
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 });
