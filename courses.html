@@ -230,9 +230,10 @@
     footer p { margin: 6px 0; color: #d8e2ef; }
     footer a { color: var(--gold); }
     .brand-name{display:inline-block!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;color:inherit!important;font-size:15px!important;font-weight:800!important;line-height:1.25!important;letter-spacing:.15px;white-space:nowrap;box-shadow:none!important}
-    .brand-name .brand-digital{color:#ff9933!important}
-    .brand-name .brand-growth{color:#ffffff!important;text-shadow:0 0 1px #071b35,0 0 2px #071b35}
-    .brand-name .brand-hub{color:#138808!important}
+    /* Brand name uses one consistent colour; no tricolour text */
+    .brand-name .brand-digital,
+    .brand-name .brand-growth,
+    .brand-name .brand-hub{color:#ffffff!important;text-shadow:none!important}
     .brand-name small{display:block;margin-top:4px;color:inherit!important;font-size:8px!important;font-weight:600;letter-spacing:1px}
     @media(max-width:480px){.brand-name{font-size:12px!important}.brand-name small{font-size:7px!important;letter-spacing:.55px}}
     .topbar .menu { display:none; border:0; border-radius:8px; padding:9px 13px; background:#fff; color:var(--navy); font-weight:700; cursor:pointer; }
@@ -264,20 +265,20 @@
 .topbar .brand{display:flex!important;align-items:center!important;gap:8px!important}
 .topbar .brand>img{
   display:block!important;
-  width:22px!important;height:22px!important;
-  min-width:22px!important;min-height:22px!important;
-  max-width:22px!important;max-height:22px!important;
-  flex:0 0 22px!important;
+  width:18px!important;height:18px!important;
+  min-width:18px!important;min-height:18px!important;
+  max-width:18px!important;max-height:18px!important;
+  flex:0 0 18px!important;
   object-fit:contain!important;
   background:transparent!important;border:0!important;border-radius:0!important;
   padding:0!important;margin:0!important;box-shadow:none!important;
 }
 @media(max-width:480px){
   .topbar .brand>img{
-    width:20px!important;height:20px!important;
-    min-width:20px!important;min-height:20px!important;
-    max-width:20px!important;max-height:20px!important;
-    flex-basis:20px!important;
+    width:18px!important;height:18px!important;
+    min-width:18px!important;min-height:18px!important;
+    max-width:18px!important;max-height:18px!important;
+    flex-basis:18px!important;
   }
 }
 
