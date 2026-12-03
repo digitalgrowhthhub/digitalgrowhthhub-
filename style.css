@@ -659,8 +659,7 @@ footer a:hover{color:#fff}
 }
 
 
-/* DIGITAL GROWTH HUB — INDIAN TRICOLOUR BRANDING */
-/* Tricolour is applied to live text only — never as a badge or graphic */
+/* DIGITAL GROWTH HUB — PREMIUM SINGLE-COLOUR BRAND TEXT */
 .brand-name{
   display:inline-block!important;
   width:auto!important;
@@ -670,7 +669,7 @@ footer a:hover{color:#fff}
   border:0!important;
   border-radius:0!important;
   background:transparent!important;
-  color:inherit!important;
+  color:#ffffff!important;
   font-size:15px!important;
   font-weight:800!important;
   line-height:1.25!important;
@@ -678,9 +677,12 @@ footer a:hover{color:#fff}
   white-space:nowrap;
   box-shadow:none!important;
 }
-.brand-name .brand-digital{color:#ff9933!important}
-.brand-name .brand-growth{color:#ffffff!important;text-shadow:0 0 1px #071b35, 0 0 2px #071b35}
-.brand-name .brand-hub{color:#138808!important}
+.brand-name .brand-digital,
+.brand-name .brand-growth,
+.brand-name .brand-hub{
+  color:#ffffff!important;
+  text-shadow:none!important;
+}
 .brand-name small{
   display:block;
   margin-top:4px;
