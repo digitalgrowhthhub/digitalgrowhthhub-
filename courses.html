@@ -280,6 +280,29 @@
     flex-basis:20px!important;
   }
 }
+
+/* Student Portal: subtle Digital Growth Hub logo watermark */
+.dgh-login-dialog{
+  overflow:hidden!important;
+  isolation:isolate;
+}
+.dgh-login-dialog::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background-image:url("IMG_logo.png");
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:180px auto;
+  opacity:.06;
+}
+.dgh-login-dialog>*{
+  position:relative;
+  z-index:1;
+}
+
 </style>
 </head>
 <body>
