@@ -723,3 +723,37 @@ footer a:hover{color:#fff}
 .brand-inline-logo{width:24px!important;height:24px!important;max-width:24px!important;max-height:24px!important;object-fit:contain!important;}
 .welcome-section-logo{width:48px!important;height:48px!important;max-width:48px!important;max-height:48px!important;object-fit:contain!important;}
 @media(max-width:480px){.brand img{width:30px!important;height:30px!important;max-width:30px!important;max-height:30px!important}.footer-brand-logo{width:28px!important;height:28px!important;max-width:28px!important;max-height:28px!important}.brand-inline-logo{width:22px!important;height:22px!important;max-width:22px!important;max-height:22px!important}}
+
+
+/* FIXED BRAND HEADER — stays visible while the page scrolls */
+header{
+  position:fixed!important;
+  top:0!important;
+  left:0!important;
+  right:0!important;
+  width:100%!important;
+  z-index:1000!important;
+  background:rgba(255,255,255,.98)!important;
+  -webkit-backdrop-filter:blur(12px);
+  backdrop-filter:blur(12px);
+  box-shadow:0 3px 20px rgba(11,31,58,.09)!important;
+}
+body{padding-top:76px!important}
+header .navbar{min-height:76px!important}
+header .brand{flex-shrink:0}
+header .brand img{
+  display:block!important;
+  width:36px!important;height:36px!important;
+  min-width:36px!important;min-height:36px!important;
+  max-width:36px!important;max-height:36px!important;
+  object-fit:contain!important;
+  background:transparent!important;
+  border:0!important;border-radius:0!important;
+  padding:0!important;box-shadow:none!important;
+}
+@media(max-width:700px){
+  body{padding-top:68px!important}
+  header .navbar{min-height:68px!important}
+  header .brand img{width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important;max-width:32px!important;max-height:32px!important}
+  header .navlinks{top:68px!important}
+}
