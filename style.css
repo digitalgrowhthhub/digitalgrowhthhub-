@@ -757,3 +757,26 @@ header .brand img{
   header .brand img{width:32px!important;height:32px!important;min-width:32px!important;min-height:32px!important;max-width:32px!important;max-height:32px!important}
   header .navlinks{top:68px!important}
 }
+
+
+/* FIX: prevent legacy .brand span rules from rendering each brand word as a blue tile */
+.brand .brand-name .brand-digital,
+.brand .brand-name .brand-growth,
+.brand .brand-name .brand-hub{
+  display:inline!important;
+  width:auto!important;
+  height:auto!important;
+  min-width:0!important;
+  min-height:0!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  background-image:none!important;
+  box-shadow:none!important;
+  color:var(--navy)!important;
+  font-size:inherit!important;
+  line-height:inherit!important;
+  font-weight:800!important;
+}
