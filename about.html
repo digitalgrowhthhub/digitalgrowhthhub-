@@ -11,6 +11,8 @@
   <link rel="icon" href="IMG_logo.png">
   <link rel="stylesheet" href="style.css?v=20261206b">
 <style>
+.language-switch{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}.language-btn{border:1px solid #cbdcf2;background:#fff;color:var(--navy);padding:10px 18px;border-radius:10px;font-weight:800;cursor:pointer}.language-btn.active{background:var(--navy);color:#fff;border-color:var(--navy)}[hidden]{display:none!important}.lang-en,.lang-hi{transition:opacity .2s}
+
 .founder-about{display:grid;grid-template-columns:.78fr 1.22fr;gap:36px;align-items:center;margin:0 0 38px;padding:26px;border:1px solid var(--border);border-radius:22px;background:#fff;box-shadow:var(--shadow)}
 .founder-about-photo{padding:10px;border:1px solid var(--border);border-radius:18px;background:#f5f9ff}
 .founder-about-photo img{display:block;width:100%;max-height:440px;object-fit:cover;border-radius:12px}
@@ -46,11 +48,12 @@
   <section class="hero">
     <div class="container">
       <div class="kicker">Who We Are</div>
-      <h1>About <span>Digital Growth Hub</span></h1>
-      <p>
-        A learning community focused on practical digital,
-        creative, AI, business and professional skills.
-      </p>
+      <h1><span class="lang-hi">हमारे बारे में</span><span class="lang-en">About</span> <span>Digital Growth Hub</span></h1>
+      <p><span class="lang-hi">Practical Digital Skills, सही Guidance और बेहतर Learning Opportunities के लिए एक Learning Community.</span><span class="lang-en">A learning community focused on practical digital, creative, AI, business and professional skills.</span></p>
+      <div class="language-switch" role="group" aria-label="Choose language">
+        <button type="button" class="language-btn active" data-language="hi" aria-pressed="true">🇮🇳 हिंदी</button>
+        <button type="button" class="language-btn" data-language="en" aria-pressed="false">🇬🇧 English</button>
+      </div>
     </div>
   </section>
 
@@ -58,74 +61,62 @@
     <div class="container">
 
 
-      <section class="founder-about">
-        <div class="founder-about-photo">
-          <img src="mentor.png" alt="Ravi Ranjan, Founder of Digital Growth Hub">
-        </div>
+      <section class="founder-about lang-hi">
+        <div class="founder-about-photo"><img src="mentor.png" alt="Ravi Ranjan, Founder of Digital Growth Hub"></div>
         <div class="founder-about-copy">
           <div class="kicker">Founder &amp; Super Admin</div>
-          <h2>Meet Our Founder</h2>
+          <h2>Founder’s Journey – संघर्ष से सोच तक</h2>
           <h3>Ravi Ranjan</h3>
-          <p><strong>Based in Patna, Bihar</strong></p>
-          <p>Ravi Ranjan comes from an IT educational background and holds a B.Sc. in Information Technology (B.Sc. IT). He brings around 3–4 years of overall job experience, along with approximately 2 years of experience in digital marketing.</p>
-          <p>For about a year, he has also been helping and teaching people offline about the digital marketing industry, its practical skills and opportunities.</p>
-          <h3>His Mission</h3>
-          <p>To help more people understand and learn practical digital marketing and career-relevant skills, making useful guidance accessible to beginners and learners.</p>
-          <h3>His Vision</h3>
-          <p>To take this learning support beyond offline sessions and reach more learners through online education, so people from different places can build skills, confidence and explore new opportunities.</p>
+          <p><strong>Founder, Digital Growth Hub | B.Sc. in Information Technology</strong></p>
+          <p>मेरी यह सोच सिर्फ किताबों या इंटरनेट से नहीं आई है। इसके पीछे मेरी अपनी Real-Life Experiences हैं। मैंने भी अपनी जिंदगी में Career बनाने के लिए काफी संघर्ष किया है।</p>
+          <p>ना जाने कितनी जगह Interviews दिए, लेकिन कई बार Selection तक नहीं हुआ। कहीं Selection हुआ भी, तो कई बार मेरी मेहनत, जिम्मेदारियों और Expectations के मुताबिक Salary नहीं मिल पाती थी।</p>
+          <p>कभी Career Growth की उम्मीद होती थी, लेकिन Promotion के मौके नहीं मिलते थे। कभी Workplace की परिस्थितियाँ ऐसी बन जाती थीं कि इंसान को मजबूर होकर अपना काम छोड़ने के बारे में सोचना पड़ता था। मैंने यह सब खुद महसूस किया है।</p>
+          <p>मेरा मानना है कि ऐसी परिस्थितियों से आज भी बहुत सारे युवा गुजर रहे हैं। कोई नौकरी की तलाश में है, कोई कम Salary में काम कर रहा है, कोई अपनी मेहनत के बावजूद आगे नहीं बढ़ पा रहा और कोई अपने परिवार की जिम्मेदारियों के बीच अपने सपनों को पीछे छोड़ रहा है।</p>
+          <p>इन्हीं अनुभवों ने मुझे सोचने पर मजबूर किया कि क्या Career बनाने के लिए हमारे पास सिर्फ एक ही रास्ता होना चाहिए? क्या हमें नौकरी के साथ-साथ नई Digital Skills सीखने, अपनी Knowledge बढ़ाने और नए Career Options को समझने का मौका नहीं मिलना चाहिए?</p>
+          <p>मैं यह नहीं कहता कि नौकरी करना गलत है। नौकरी भी एक सम्मानजनक रास्ता है। लेकिन मेरा मानना है कि हर व्यक्ति के पास सीखने, आगे बढ़ने और अपने लिए नए रास्ते तलाशने के विकल्प होने चाहिए।</p>
+          <p><strong>इसी सोच ने मुझे Digital Growth Hub शुरू करने की प्रेरणा दी।</strong></p>
+          <p>मेरा उद्देश्य किसी को नौकरी छोड़ने के लिए प्रेरित करना नहीं है, बल्कि लोगों को जागरूक और Skillful बनाने में मदद करना है, ताकि वे अपने Career के बारे में बेहतर निर्णय ले सकें। सही समय पर मिली सही Guidance किसी की सोच और उसके भविष्य की दिशा बदल सकती है।</p>
           <a class="btn outline" href="https://www.instagram.com/ravi_ranjan.26/" target="_blank" rel="noopener">Follow Ravi on Instagram</a>
         </div>
       </section>
 
-      <div class="grid">
-        <article class="card">
-          <div class="icon">🎯</div>
-          <h3>Our Mission</h3>
-          <p>
-            To make practical digital and professional skills
-            more accessible through structured learning,
-            guided practice and clear learning pathways.
-          </p>
-        </article>
+      <section class="founder-about lang-en" hidden>
+        <div class="founder-about-photo"><img src="mentor.png" alt="Ravi Ranjan, Founder of Digital Growth Hub"></div>
+        <div class="founder-about-copy">
+          <div class="kicker">Founder &amp; Super Admin</div>
+          <h2>Founder’s Journey – From Struggles to a Vision</h2>
+          <h3>Ravi Ranjan</h3>
+          <p><strong>Founder, Digital Growth Hub | B.Sc. in Information Technology</strong></p>
+          <p>My vision did not come only from books or the internet. It is rooted in my own real-life experiences. I have faced many challenges while trying to build my career.</p>
+          <p>I attended interviews at many places, but often did not get selected. Even when I got selected, the salary did not always match my efforts, responsibilities and expectations.</p>
+          <p>At times, I hoped for career growth but did not get promotion opportunities. Sometimes, workplace circumstances made me consider leaving a job. I have personally experienced these situations.</p>
+          <p>I believe many young people still go through similar challenges. Some are looking for jobs, some work for a lower salary, some struggle to grow despite their efforts, and others put their dreams aside because of family responsibilities.</p>
+          <p>These experiences made me ask: Should there be only one path to building a career? Shouldn't people also have opportunities to learn digital skills, expand their knowledge and explore different career options while continuing their jobs?</p>
+          <p>I do not believe that having a job is wrong. A job is a respectable career path. But I believe everyone should have options to learn, grow and explore new possibilities.</p>
+          <p><strong>This very thought inspired me to start Digital Growth Hub.</strong></p>
+          <p>My goal is not to encourage anyone to leave their job. It is to help people become more aware and develop skills so they can make better career decisions. The right guidance at the right time can change the way someone thinks about their future.</p>
+          <a class="btn outline" href="https://www.instagram.com/ravi_ranjan.26/" target="_blank" rel="noopener">Follow Ravi on Instagram</a>
+        </div>
+      </section>
 
-        <article class="card">
-          <div class="icon">🚀</div>
-          <h3>Our Vision</h3>
-          <p>
-            To build a learning community where people can
-            develop relevant skills, strengthen confidence
-            and prepare for evolving opportunities.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="icon">📚</div>
-          <h3>Our Approach</h3>
-          <p>
-            Step-by-step lessons, practical assignments,
-            project-based learning and continuous improvement.
-          </p>
-        </article>
+      <div class="grid lang-hi">
+        <article class="card"><div class="icon">🎯</div><h3>हमारा Mission</h3><p>Structured Learning, Guided Practice और Clear Learning Pathways के माध्यम से Practical Digital और Professional Skills को अधिक लोगों तक पहुँचाना।</p></article>
+        <article class="card"><div class="icon">🚀</div><h3>हमारा Vision</h3><p>एक ऐसी Learning Community बनाना जहाँ लोग Relevant Skills सीखें, Confidence बढ़ाएँ और बदलते Career Opportunities के लिए खुद को तैयार करें।</p></article>
+        <article class="card"><div class="icon">📚</div><h3>हमारा Approach</h3><p>Step-by-step Lessons, Practical Assignments, Project-based Learning और लगातार Improvement पर ध्यान देना।</p></article>
+      </div>
+      <div class="grid lang-en" hidden>
+        <article class="card"><div class="icon">🎯</div><h3>Our Mission</h3><p>To make practical digital and professional skills more accessible through structured learning, guided practice and clear learning pathways.</p></article>
+        <article class="card"><div class="icon">🚀</div><h3>Our Vision</h3><p>To build a learning community where people can develop relevant skills, strengthen confidence and prepare for evolving career opportunities.</p></article>
+        <article class="card"><div class="icon">📚</div><h3>Our Approach</h3><p>Step-by-step lessons, practical assignments, project-based learning and continuous improvement.</p></article>
       </div>
 
-      <div class="two-col" style="margin-top:20px">
-        <div class="info">
-          <h3>What We Do</h3>
-          <p>
-            Programmes in digital marketing, social media,
-            content creation, design, video editing,
-            AI tools, communication and professional development.
-          </p>
-        </div>
-
-        <div class="info">
-          <h3>Our Commitment</h3>
-          <p>
-            We aim to publish clear syllabuses, realistic
-            programme information and transparent pricing.
-            We do not promise guaranteed jobs or income.
-          </p>
-        </div>
+      <div class="two-col lang-hi" style="margin-top:20px">
+        <div class="info"><h3>हम क्या करते हैं?</h3><p>Digital Marketing, Social Media, Content Creation, Design, Video Editing, AI Tools, Communication और Professional Development से जुड़े Programmes.</p></div>
+        <div class="info"><h3>हमारी प्रतिबद्धता</h3><p>हम Clear Syllabus, वास्तविक Programme Details और Transparent Pricing देने का प्रयास करते हैं। हम Guaranteed Job या Income का वादा नहीं करते।</p></div>
+      </div>
+      <div class="two-col lang-en" style="margin-top:20px" hidden>
+        <div class="info"><h3>What We Do</h3><p>Programmes in digital marketing, social media, content creation, design, video editing, AI tools, communication and professional development.</p></div>
+        <div class="info"><h3>Our Commitment</h3><p>We aim to provide clear syllabuses, realistic programme information and transparent pricing. We do not promise guaranteed jobs or income.</p></div>
       </div>
 
     </div>
