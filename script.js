@@ -29,6 +29,22 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-dgh-login-close]").forEach((button) => button.addEventListener("click", closeLogin));
   if (window.location.hash === "#student-login") openLogin();
 
+  const languageButtons = document.querySelectorAll("[data-language]");
+  if (languageButtons.length) {
+    const setLanguage = (language) => {
+      document.querySelectorAll(".lang-hi").forEach((node) => { node.hidden = language !== "hi"; });
+      document.querySelectorAll(".lang-en").forEach((node) => { node.hidden = language !== "en"; });
+      languageButtons.forEach((button) => {
+        const active = button.dataset.language === language;
+        button.classList.toggle("active", active);
+        button.setAttribute("aria-pressed", String(active));
+      });
+      document.documentElement.lang = language;
+    };
+    languageButtons.forEach((button) => button.addEventListener("click", () => setLanguage(button.dataset.language)));
+    setLanguage("hi");
+  }
+
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 });
