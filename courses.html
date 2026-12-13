@@ -251,6 +251,11 @@
 .dgh-login-modal.is-open{display:flex}
 .dgh-login-backdrop{position:absolute;inset:0;background:rgba(4,15,32,.7)}
 .dgh-login-dialog{position:relative;width:min(420px,100%);padding:32px 26px 26px;border-radius:20px;background:#fff;text-align:center;box-shadow:0 24px 70px rgba(0,0,0,.3)}
+.dgh-login-dialog{isolation:isolate;overflow:hidden}
+.dgh-login-dialog::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:url("IMG_logo.png");background-repeat:no-repeat;background-position:center;background-size:190px 190px;opacity:.09}
+.dgh-login-dialog>*{position:relative;z-index:1}
+@media(max-width:480px){.dgh-login-dialog::before{background-size:160px 160px}}
+
 .dgh-login-x{position:absolute;right:12px;top:7px;border:0;background:transparent;color:#536174;font-size:29px;cursor:pointer}
 .dgh-login-lock{font-size:34px;margin:2px 0 8px}
 .dgh-login-eyebrow{margin:0;color:#1769ff;font-size:11px;font-weight:800;letter-spacing:1.5px}
