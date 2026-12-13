@@ -15,5 +15,20 @@ document.addEventListener("DOMContentLoaded", () => {
     founderButtons.forEach(btn=>{const active=btn.dataset.founderLanguage===lang;btn.classList.toggle("active",active);btn.setAttribute("aria-pressed",String(active));});
   };
   if(founderButtons.length){founderButtons.forEach(btn=>btn.addEventListener("click",()=>setFounderLanguage(btn.dataset.founderLanguage)));setFounderLanguage("en");}
+
+  // Basic protection against casual image saving on touch and desktop devices.
+  // This discourages long-press/context-menu and drag-to-desktop; it cannot stop screenshots.
+  document.querySelectorAll("img").forEach(img=>{
+    img.setAttribute("draggable","false");
+    img.style.webkitTouchCallout="none";
+    img.style.webkitUserSelect="none";
+    img.style.userSelect="none";
+  });
+  document.addEventListener("contextmenu",event=>{
+    if(event.target && event.target.closest && event.target.closest("img")) event.preventDefault();
+  });
+  document.addEventListener("dragstart",event=>{
+    if(event.target && event.target.closest && event.target.closest("img")) event.preventDefault();
+  });
   const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();
 });
