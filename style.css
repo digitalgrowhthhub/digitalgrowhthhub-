@@ -794,3 +794,31 @@ header .brand img{
 header .navbar .brand{display:flex!important;align-items:center!important;gap:11px!important}
 header .navbar .brand .brand-name{position:relative;top:4px}
 @media(max-width:700px){header .navbar .brand .brand-name{top:5px}}
+
+
+/* Student Login: visible, subtle logo watermark behind all dialog content */
+.dgh-login-dialog{
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+  background:#ffffff!important;
+}
+.dgh-login-dialog::before{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  z-index:0!important;
+  pointer-events:none!important;
+  background-image:url("IMG_logo.png")!important;
+  background-repeat:no-repeat!important;
+  background-position:center center!important;
+  background-size:190px 190px!important;
+  opacity:.09!important;
+}
+.dgh-login-dialog>*{
+  position:relative;
+  z-index:1;
+}
+@media(max-width:480px){
+  .dgh-login-dialog::before{background-size:160px 160px!important}
+}
