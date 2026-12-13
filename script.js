@@ -7,6 +7,12 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-dgh-login-open]").forEach(b=>b.addEventListener("click",openLogin));
   document.querySelectorAll("[data-dgh-login-close]").forEach(b=>b.addEventListener("click",closeLogin));
   if(location.hash==="#student-login")openLogin();
+  // Keep the official brand identity and English brand messaging untranslated.
+  document.querySelectorAll(".brand,.brand-name,.brand-heading,.footer-brand").forEach(el=>{el.classList.add("notranslate");el.setAttribute("translate","no");});
+  document.querySelectorAll("p,small,strong,h1,h2,h3").forEach(el=>{
+    const value=(el.textContent||"").trim().replace(/\\s+/g," ");
+    if(value==="Learn Today. Grow Tomorrow."){el.classList.add("notranslate");el.setAttribute("translate","no");}
+  });
   const localButtons=document.querySelectorAll("[data-language]");
   const setLocalLanguage=lang=>{
     document.querySelectorAll(".lang-hi").forEach(n=>n.hidden=lang!=="hi");
