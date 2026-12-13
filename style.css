@@ -780,3 +780,11 @@ header .brand img{
   line-height:inherit!important;
   font-weight:800!important;
 }
+
+/* Shared Hindi / English language selector */
+.dgh-language-control{display:flex;align-items:center;gap:5px;flex-shrink:0;margin-left:4px}
+.dgh-language-control button{border:1px solid #cbdcf2;background:#fff;color:#0b1f3a;border-radius:8px;padding:7px 10px;font-size:12px;font-weight:800;cursor:pointer}
+.dgh-language-control button.is-active{background:#0b1f3a;color:#fff;border-color:#0b1f3a}
+#google_translate_element{position:fixed;left:-10000px;top:0;width:1px;height:1px;overflow:hidden}
+.goog-te-banner-frame,.skiptranslate{display:none!important}body{top:0!important}
+@media(max-width:700px){.dgh-language-control{padding:10px 0 4px;margin:0}.dgh-language-control button{flex:1}}
